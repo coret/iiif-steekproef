@@ -443,3 +443,68 @@ https://n2t.net/ark:/11634/dataset
 
 # MHM - Moluks Historisch Museum - Verhalen — 1 manifesten
 https://collecties.museum-maluku.nl/AtlantisPubliek/data/dataset/MHM+-+Moluks+Historisch+Museum+-+Verhalen
+
+# --- gevonden met src/discover.ts op 30 november 2026 ---
+
+# Nederlands Openluchtmuseum — 56.368 manifesten
+https://n2t.net/ark:/45836/dataset
+
+# Dataset Beeldbank Erfgoed 's-Hertogenbosch — 43.925 manifesten
+https://zoeken.erfgoedshertogenbosch.nl/AtlantisPubliek/data/dataset/Dataset+Beeldbank+Erfgoed+%27s-Hertogenbosch
+
+# Centraal Museum — 13.984 manifesten
+https://n2t.net/ark:/60883/dataset
+
+# Document collection of the Jewish Cultural Quarter — 11.366 manifesten
+https://data.jck.nl/datacatalog/documents
+
+# (geen titel in het register) — 11.366 manifesten
+https://collections.jck.nl/datacatalog/documents
+
+# Beeldmateriaal Maassluis (1850-heden) — 9.511 manifesten
+https://maas.hosting.deventit.net/AtlantisPubliek/data/dataset/Beeldmateriaal+Maassluis+(1850-heden)
+
+# Dataset Knowledge Graph — 8.794 manifesten
+https://data.netwerkdigitaalerfgoed.nl/dataset-knowledge-graph
+
+# Museumfabriek — 6.451 manifesten
+https://n2t.net/ark:/85165/dataset
+
+# (geen titel in het register) — 6.444 manifesten
+https://www.ldmax.nl/datasets/Q2203052/collectie
+
+# Beeldmateriaal over Briefhoofden in Weert — 3.844 manifesten
+https://studiezaal.erfgoedhuisweert.nl/AtlantisPubliek/data/dataset/Beeldmateriaal+over+Briefhoofden+in+Weert
+
+# Beeldmateriaal Tweede Wereldoorlog in Weert — 1.835 manifesten
+https://studiezaal.erfgoedhuisweert.nl/AtlantisPubliek/data/dataset/Beeldmateriaal+Tweede+Wereldoorlog+in+Weert
+
+# RVEN Schepenregister Dataset — 1.714 manifesten
+https://rven.info/id/dataset/rven
+
+# Befreiungsmuseum Zeeland — 486 manifesten
+https://n2t.net/ark:/65330/dataset
+
+# Nationaal Monument Kamp Vught — 386 manifesten
+https://n2t.net/ark:/74906/dataset
+
+# Beeldmateriaal over Indisch erfgoed in Weert — 178 manifesten
+https://studiezaal.erfgoedhuisweert.nl/AtlantisPubliek/data/dataset/Beeldmateriaal+over+Indisch+erfgoed+in+Weert
+
+# Beeldmateriaal Maassluis Tweede Wereldoorlog — 134 manifesten
+https://maas.hosting.deventit.net/AtlantisPubliek/data/dataset/Beeldmateriaal+Maassluis+Tweede+Wereldoorlog
+
+# Anne Frank House — 91 manifesten
+https://data.annefrank.org/datasets/Q4452658/collectie
+
+# Maastrichts zilver — 3 manifesten
+https://www.bonnefanten.nl/ark:/57465/6589d0ec-8127-475a-bfc2-9990af87b7c3
+
+# Hedendaagse kunst ca. 1980-heden — 2 manifesten
+https://www.bonnefanten.nl/ark:/57465/9db3c85c-0e01-43f3-8f29-7a1d6ee51e0a
+
+# Vroeg italiaanse schilderkunst — 2 manifesten
+https://www.bonnefanten.nl/ark:/57465/67f0a5a2-44f4-4104-8908-486f74deb8ec
+
+# Decoraties Maastrichts aardewerk, 1836-1969 — 1 manifesten
+https://id.tracelimburg.nl/decoraties/dataset/decorbladen

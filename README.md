@@ -92,6 +92,19 @@ bronnen geven niet elke dag hetzelfde antwoord (een tweede run dezelfde ochtend
 verloor één dataset aan een time-out), en wat NDE in de DKG vastlegt verschuift
 mee.
 
+De run van 30 november 2026 (167 datasets, 21 nieuw uit `src/discover.ts`)
+leverde nog minder op: de DKG kende van **42 datasets manifesten**, samen 209
+IRI's, en het resultaat was **10 datasets met 47 manifesten** (waarvan 25 via de
+[workaround](#workaround-toch-uit-de-distributie) bij KW Personen). 125 datasets
+hadden geen manifest-IRI in de DKG. Bij de 33 waar geen enkel manifest laadde,
+was de grootste groep nieuw: 16 datasets waarvan elk manifest "laadt niet in
+een viewer" gaf, allemaal op Atlantis-hosts. Geen enkel manifest kreeg deze keer
+nog een Cloudflare-challenge. Die hosts laten hun manifesten nu door, en dan
+blijkt wat de challenge eerst verborg: een `null` in `annotations` (zie
+[Bekende eigenaardigheden](#bekende-eigenaardigheden-van-bronnen)). Verder:
+acht keer alleen HTTP-fouten (404 en 500), vijf keer "document niet openbaar".
+Van de 21 nieuwe datasets haalde er geen enkele de pagina.
+
 ## Fouten zichtbaar maken
 
 Bij hoogstens tien manifesten per dataset is een kapot manifest geen ruis maar
@@ -346,6 +359,11 @@ is, ook als hij ooit ergens anders komt te staan.
   of null*; alle tien manifesten die de DKG van die dataset kent lopen daarop
   stuk, dus die dataset valt in zijn geheel af. Zulke manifesten renderen in
   geen enkele Vault-viewer, dus stap 3 filtert ze eruit en meldt het.
+  Bij de run van 30 november 2026 bleek dit geen FEHAC-kwestie maar een
+  Atlantis-patroon: op tien Atlantis-hosts liep bij 19 datasets minstens één
+  manifest hierop stuk, bij 16 elk manifest. Nagekeken bij FEHAC en
+  `atlantislite.deventit.nl`: daar staat elke keer `"annotations": [null]` op
+  het canvas.
 - **403 van Atlantis-hosts, om twee redenen.** Bij de run van 29 oktober 2026
   gaf op veertien datasets élk manifest dat de DKG kent een 403, allemaal op
   Atlantis-installaties van DeventIT. Daar zitten twee verschillende dingen
@@ -369,6 +387,10 @@ is, ook als hij ooit ergens anders komt te staan.
   zo'n 20 organisaties en minstens 35 datasets, en NDE's eigen crawler komt er
   wél doorheen. Het volledige onderzoek, met deelbare curl-voorbeelden, staat
   in `cloudflare.md`, dat buiten de repository blijft.
+  Stand op 30 november 2026: de homepage van die vier hosts geeft nog steeds
+  `cf-mitigated: challenge`, maar `/IIIF/` en `/AtlantisPubliek/data/` geven
+  weer gewoon HTTP 200. De challenge lijkt daar dus uitgezonderd. Bij de run
+  van die dag kwam hij in de foutenlijst niet meer voor.
 - **Te veel tegelijk is te veel.** Alle manifesten van één dataset staan bij
   dezelfde server. Met vijf gelijktijdige verzoeken liep bij `Krantenpaginas`
   (Coda Apeldoorn) 4 van de 9 manifesten in een time-out; met twee laadden ze
